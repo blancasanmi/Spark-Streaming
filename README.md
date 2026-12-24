@@ -132,9 +132,13 @@ Notice how Spark processes data in **micro-batches**.
 Answer the following questions after completing the lab:
 
 - How is Spark Streaming different from a Kafka consumer?
+Spark acts like a consumer ! It can split the work across different machines better. It can also transform data better
 - What role does Kafka play in this pipeline?
+Kafka is needed to send those messages (data storage)
 - What role does Spark play?
+the role of a consumer
 - Why separate data storage (Kafka) from computation (Spark)?
+different applications can still read from the kafka 
 
 ---
 
