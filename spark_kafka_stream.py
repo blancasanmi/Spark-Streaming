@@ -13,6 +13,7 @@ def main():
     .appName("Spark Kafka Stream App")
     .getOrCreate()
     )
+    spark.sparkContext.setLogLevel("WARN") # I add this to reduce the amount of log output for clarity
 
 
     # TODO 3: Define Kafka connection parameters

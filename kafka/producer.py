@@ -19,6 +19,7 @@ class JSONProducer:
         
     def start(self):
         for record in self.json_data:
+            print(f"Sending record to topic {self.topic}: {record}")
             time.sleep(1)  # Optional: Add a delay to simulate real-time streaming
             self.producer.send(self.topic, json.dumps(record).encode('utf-8'))           
                 
